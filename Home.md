@@ -13,6 +13,8 @@ A compositior is required, my preference is picom.
 The modifications mainly affect /gtk-3.0/gtk.css. Color changes have been introduced using global color
 definitions, so it is quite easy to change colors.
 
+As only /gtk-3.0/gtk.css was changed, I will not provide the complete theme here to avoid plagiarism/redundancy. Please download the original Qogir by vinceliuice and exchange /gtk-3.0/gtk.ss.
+
 https://github.com/vinceliuice/Qogir-theme
 
 https://github.com/horst3180/arc-theme
