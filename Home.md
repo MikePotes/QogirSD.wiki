@@ -33,6 +33,6 @@ Dialogs:
 
 # How to install:
 
-Download Qogir-Theme, add it to your theme-directory. Rename if yo like to use/keep the original theme. Then exchange the gtk.css provided here with .../your_Qogir_dir/gtk-3.0/gtk.css.
+Download Qogir-Theme, add it to your theme-directory. Rename if you like to use/keep the original theme. Then exchange the gtk.css provided here with .../your_Qogir_dir/gtk-3.0/gtk.css.
 
 
